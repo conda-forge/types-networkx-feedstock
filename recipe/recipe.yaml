@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: types-networkx
-  version: "3.7.0.20261217"
+  version: "3.7.0.20261218"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | replace('-', '_') }}-${{ version }}.tar.gz
-  sha256: a5801d56247beaf44f5c9405258bc896c83c702ee33b7256efd1c50106cee562
+  sha256: a191943d0d68688d7546839b490adb70dcd1e372cfacb607d3842b77a504208a
 
 build:
   number: 0
